@@ -1,4 +1,5 @@
 Crop Production Prediction in India Using Deep Neural Networks
+
 Project Overview
 
 This project develops a machine learning model to predict agricultural crop production levels in India using a Deep Neural Network (DNN). The model analyzes weather and crop-related data to classify production into two categories: High or Low.
